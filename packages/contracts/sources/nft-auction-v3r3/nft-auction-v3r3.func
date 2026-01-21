@@ -181,7 +181,7 @@ global slice    nft_addr; ;; nft address
     .store_coins(mp_fee)
     .store_uint(0, 1 + 4 + 4 + 64 + 32 + 1 + 1)
     .store_uint(0, 32)
-    .store_slice(msg::mp_msg());
+    .store_slice(msg::mytonwallet_withdraw());
 
     send_raw_message(mp_transfer.end_cell(), 2);
   }
@@ -195,7 +195,7 @@ global slice    nft_addr; ;; nft address
     .store_coins(royalty_fee)
     .store_uint(0, 1 + 4 + 4 + 64 + 32 + 1 + 1)
     .store_uint(0, 32)
-    .store_slice(msg::royalty_msg());
+    .store_slice(msg::mytonwallet_withdraw());
 
     send_raw_message(royalty_transfer.end_cell(), 2);
   }
@@ -207,7 +207,7 @@ global slice    nft_addr; ;; nft address
     .store_coins(profit)
     .store_uint(0, 1 + 4 + 4 + 64 + 32 + 1 + 1)
     .store_uint(0, 32)
-    .store_slice(msg::profit_msg());
+    .store_slice(msg::mytonwallet_withdraw());
 
     send_raw_message(prev_owner_msg.end_cell(), 2);
   }
