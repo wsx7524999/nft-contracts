@@ -1,0 +1,18 @@
+{
+  "name": "MyTonWallet Direct Withdrawal Configuration",
+  "version": "1.0.0",
+  "description": "Configuration for direct withdrawal functionality to MyTonWallet",
+  "withdrawalSettings": {
+    "enabled": true,
+    "directWithdrawal": true,
+    "miniAppSupport": false,
+    "withdrawalMethod": "direct",
+    "walletType": "MyTonWallet"
+  },
+  "metadata": {
+    "owner": "Bao Lam",
+    "dateOfBirth": "03.01.1971",
+    "phone": "+61466037447",
+    "email": "wsx7524999@outlook.com"
+  }
+}
